@@ -10,6 +10,6 @@ namespace EcommerceMVC.Models
 		public string Nombre { get; set; }
 		public bool Activo { get; set; }
 
-		public List<Producto> Productos { get; set; }
+		public List<Producto>? Productos { get; set; }
 	}
 }
